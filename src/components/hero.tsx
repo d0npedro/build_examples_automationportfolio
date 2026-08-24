@@ -10,13 +10,16 @@ export function Hero() {
     >
       <div className="mx-auto grid max-w-site gap-10 px-5 py-16 sm:px-8 sm:py-24 lg:grid-cols-12 lg:gap-12 lg:py-28">
         <div className="stagger-in lg:col-span-7">
-          <p className="folio">01 — Introduction</p>
+          <p className="folio">01 // intro</p>
           <h1 className="display mt-5 text-5xl text-ink sm:text-6xl lg:text-7xl">
             Quiet systems
             <br />
             for loud
             <br />
-            <em className="italic text-forest">businesses.</em>
+            <span className="text-forest">
+              businesses
+              <span className="cursor-blink" aria-hidden="true" />
+            </span>
           </h1>
           <p className="mt-6 max-w-prose text-base text-muted sm:text-lg">
             I design production n8n workflows for operators across DACH —

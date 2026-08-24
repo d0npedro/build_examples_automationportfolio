@@ -26,7 +26,7 @@ export function Projects() {
       <div className="mx-auto max-w-site px-5 py-16 sm:px-8 sm:py-24">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="folio">02 — Selected work</p>
+            <p className="folio">02 // work</p>
             <h2 className="display mt-4 text-4xl text-ink sm:text-5xl">
               Systems in production
             </h2>
@@ -54,7 +54,7 @@ export function Projects() {
                 className={cn(
                   "h-11 shrink-0 rounded-full px-4 font-sans text-sm font-medium transition-[background-color,color,box-shadow] duration-150 ease-out",
                   active
-                    ? "bg-ink text-paper"
+                    ? "bg-forest text-forest-fg"
                     : "text-muted shadow-[var(--shadow-border)] hover:text-ink",
                 )}
               >
@@ -98,7 +98,7 @@ function ProjectCard({
     >
       <div
         className={cn(
-          "relative overflow-hidden bg-forest text-forest-fg",
+          "relative overflow-hidden bg-void text-forest",
           featured ? "aspect-folio sm:aspect-wide" : "aspect-photo",
         )}
       >
@@ -106,8 +106,8 @@ function ProjectCard({
           variant={project.variant}
           className="h-full w-full scale-110 opacity-90 transition-transform duration-500 ease-out group-hover:scale-100"
         />
-        <div className="absolute inset-0 flex items-end bg-ink/0 p-5 opacity-0 transition-[opacity,background-color] duration-200 ease-out group-hover:bg-ink/75 group-hover:opacity-100 group-focus-within:bg-ink/75 group-focus-within:opacity-100 max-md:hidden">
-          <p className="max-w-md font-sans text-sm leading-relaxed text-paper">
+        <div className="absolute inset-0 flex items-end bg-void/0 p-5 opacity-0 transition-[opacity,background-color] duration-200 ease-out group-hover:bg-void/90 group-hover:opacity-100 group-focus-within:bg-void/90 group-focus-within:opacity-100 max-md:hidden">
+          <p className="max-w-md font-mono text-sm leading-relaxed text-ink">
             {project.hover}
           </p>
         </div>

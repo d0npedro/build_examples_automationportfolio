@@ -3,18 +3,18 @@ import { nav, site } from "@/lib/content";
 
 export function SiteFooter() {
   return (
-    <footer className="bg-ink text-paper">
+    <footer className="border-t border-line bg-void text-ink">
       <div className="mx-auto max-w-site px-5 py-16 sm:px-8 sm:py-20">
-        <div className="flex flex-col gap-8 border-b border-paper/15 pb-12 lg:flex-row lg:items-end lg:justify-between">
+        <div className="flex flex-col gap-8 border-b border-line pb-12 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="folio text-paper/50">Next</p>
-            <p className="display mt-3 max-w-xl text-4xl text-paper sm:text-5xl">
+            <p className="folio">next</p>
+            <p className="display mt-3 max-w-xl text-4xl text-ink sm:text-5xl">
               Let’s build the system that doesn’t need you at 11pm.
             </p>
           </div>
           <a
             href="#contact"
-            className="inline-flex h-12 items-center gap-2 rounded-lg bg-paper px-6 font-sans text-sm font-medium text-ink transition-transform duration-150 ease-out active:scale-[0.96]"
+            className="inline-flex h-12 items-center gap-2 rounded-md bg-forest px-6 font-sans text-sm font-medium text-forest-fg transition-transform duration-150 ease-out active:scale-[0.96]"
           >
             Start a brief
             <ArrowUpRight className="size-4" />
@@ -23,21 +23,23 @@ export function SiteFooter() {
 
         <div className="mt-10 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div>
-            <p className="display text-2xl">{site.mark}</p>
-            <p className="mt-2 text-sm text-paper/60">
+            <p className="font-mono text-sm font-medium tracking-tight text-forest">
+              {site.mark}
+            </p>
+            <p className="mt-2 text-sm text-muted">
               {site.name}
               <br />
               {site.role}
             </p>
           </div>
           <div>
-            <p className="folio text-paper/50">Index</p>
+            <p className="folio">Index</p>
             <ul className="mt-3 space-y-2">
               {nav.map((item) => (
                 <li key={item.href}>
                   <a
                     href={item.href}
-                    className="text-sm text-paper/80 transition-colors duration-150 hover:text-paper"
+                    className="text-sm text-muted transition-colors duration-150 hover:text-ink"
                   >
                     {item.label}
                   </a>
@@ -46,12 +48,12 @@ export function SiteFooter() {
             </ul>
           </div>
           <div>
-            <p className="folio text-paper/50">Elsewhere</p>
+            <p className="folio">Elsewhere</p>
             <ul className="mt-3 space-y-2">
               <li>
                 <a
                   href={site.github}
-                  className="inline-flex items-center gap-1 text-sm text-paper/80 hover:text-paper"
+                  className="inline-flex items-center gap-1 text-sm text-muted hover:text-ink"
                 >
                   GitHub
                   <ArrowUpRight className="size-3.5" />
@@ -60,7 +62,7 @@ export function SiteFooter() {
               <li>
                 <a
                   href={site.x}
-                  className="inline-flex items-center gap-1 text-sm text-paper/80 hover:text-paper"
+                  className="inline-flex items-center gap-1 text-sm text-muted hover:text-ink"
                 >
                   X
                   <ArrowUpRight className="size-3.5" />
@@ -69,8 +71,8 @@ export function SiteFooter() {
             </ul>
           </div>
           <div>
-            <p className="folio text-paper/50">Colophon</p>
-            <p className="mt-3 text-sm leading-relaxed text-paper/70">
+            <p className="folio">Colophon</p>
+            <p className="mt-3 text-sm leading-relaxed text-muted">
               {site.location}. Production n8n, not demo canvases.
               <br />
               {site.availability}.
@@ -78,12 +80,12 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col gap-2 border-t border-paper/15 pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-mono text-xs tracking-wide text-paper/45">
+        <div className="mt-14 flex flex-col gap-2 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
+          <p className="font-mono text-xs tracking-wide text-subtle">
             © {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>
-          <p className="font-mono text-xs tracking-wide text-paper/45">
-            Built as a working sample of systems taste.
+          <p className="font-mono text-xs tracking-wide text-subtle">
+            status: operational
           </p>
         </div>
       </div>

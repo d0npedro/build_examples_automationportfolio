@@ -5,7 +5,7 @@ export function About() {
     <section id="about" className="scroll-mt-20 border-b border-line">
       <div className="mx-auto grid max-w-site gap-12 px-5 py-16 sm:px-8 sm:py-24 lg:grid-cols-12">
         <div className="lg:col-span-5">
-          <p className="folio">03 — About</p>
+          <p className="folio">03 // about</p>
           <h2 className="display mt-4 text-4xl text-ink sm:text-5xl">
             A studio for the work that should never need a hero.
           </h2>

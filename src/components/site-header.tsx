@@ -33,7 +33,9 @@ export function SiteHeader() {
     >
       <div className="mx-auto flex h-16 max-w-site items-center justify-between px-5 sm:px-8">
         <a href="#top" className="flex items-baseline gap-2.5">
-          <span className="display text-xl leading-none text-ink">{site.mark}</span>
+          <span className="font-mono text-sm font-medium tracking-tight text-forest">
+            {site.mark}
+          </span>
           <span className="hidden font-sans text-sm text-muted sm:inline">
             {site.name}
           </span>

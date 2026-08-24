@@ -28,7 +28,7 @@ function Home() {
         <section id="contact" className="scroll-mt-20">
           <div className="mx-auto grid max-w-site gap-10 px-5 py-16 sm:px-8 sm:py-24 lg:grid-cols-12">
             <div className="lg:col-span-5">
-              <p className="folio">05 — Contact</p>
+              <p className="folio">05 // contact</p>
               <h2 className="display mt-4 text-4xl text-ink sm:text-5xl">
                 Send a brief. I’ll answer like a person.
               </h2>

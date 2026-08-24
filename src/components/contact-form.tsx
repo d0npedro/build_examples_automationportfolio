@@ -153,7 +153,7 @@ export function ContactForm() {
                 className={cn(
                   "h-11 rounded-full px-4 font-sans text-sm font-medium transition-[background-color,color,box-shadow] duration-150",
                   active
-                    ? "bg-ink text-paper"
+                    ? "bg-forest text-forest-fg"
                     : "text-muted shadow-[var(--shadow-border)] hover:text-ink",
                 )}
               >
