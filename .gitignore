@@ -1,0 +1,16 @@
+node_modules
+.output
+.vercel
+.nitro
+.tanstack
+dist
+*.log
+.DS_Store
+screenshots
+artifacts
+src/routeTree.gen.ts
+.grok/skills
+.grok/references
+.grok/status
+AGENTS.md
+AGENTS.project.md
